@@ -9,15 +9,13 @@ format:
       dark: darkly
 ---
 
-![](header.png){width=800}
-
 
 <div style="text-align: center">
 
 
-# Impact of Synthetic Images in the Training of Neural Networks for Airborne Vessel Segmentation 
+# THOR
 
-**Francisco Matilde, Gonçalo Cruz, Diogo Silva**
+**Rui Silva, Paula Gonçalves**
 
 ![](fap_afa.png){width=400}
 
